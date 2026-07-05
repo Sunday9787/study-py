@@ -4,6 +4,14 @@ dictionaryDefinitions: []
 dictionaries: []
 words:
   - docxtpl
+  - dotenv
   - tupl
+  - pydantic
+  - anyio
+  - certifi
+  - lxml
+  - fastapi
+  - starlette
+  - idna
 ignoreWords: []
 import: []
